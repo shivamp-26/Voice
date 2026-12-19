@@ -108,6 +108,3 @@ Browser tests start temporary isolated servers on ports 8124 and 8125 and requir
 
 Build with `docker build -t campusdesk .` and run with `docker run --rm -p 8000:8000 -v campus-data:/storage campusdesk`. The image uses browser voice and the saved index. Refresh outside the image. On Render or a similar Docker host, connect the repository, choose Docker, mount persistent writable storage at /storage, set DATABASE_PATH=/storage/campus.sqlite, SECURE_COOKIE=1, ADMIN_SECRET and optional Groq variables. Use a single instance, HTTPS and health path /api/health. Verify a test ticket survives a restart. SQLite needs a persistent volume. Do not put real records into this demonstration.
 
-## Limits and next steps
-
-The crawler has bounded coverage. Scans, interactive tabs, counters and flattened tables need review. BM25 can retrieve a related passage that does not fully answer a question. Names and room numbers are recognition risks. Local mode covers common phrases and simple context. Add multilingual evaluation, OCR, hybrid ranking and live provider tests next. Before an institutional pilot add identity integration, retention and deletion controls, rate limits, managed backups and approved department workflows.
