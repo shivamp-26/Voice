@@ -1,0 +1,15 @@
+**
+!frontend/
+!frontend/src/
+!frontend/src/**
+!frontend/index.html
+!frontend/vite.config.js
+!frontend/package*.json
+!backend/
+!backend/**
+!data/
+!data/sources.json
+!data/report.json
+**/__pycache__
+**/.env
+**/*.sqlite*
