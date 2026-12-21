@@ -1,5 +1,7 @@
 # CampusDesk AI
 
+live demo link- https://campusdesk-ai-l804.onrender.com/
+
 **Your campus. One conversation away.** An independent Comsync internship demonstration using IIIT Pune public information. No affiliation, administrative integration or email delivery.
 
 A resident with a broken fan needs a way to report it and check progress. An applicant needs the right programme or fee document among many dated notices. CampusDesk puts both tasks in one conversation while keeping public evidence separate from private prototype tickets.
